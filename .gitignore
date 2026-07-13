@@ -1,0 +1,16 @@
+# Virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Generated output (keep the folder, ignore its contents)
+output/*.xlsx
+temp/*
+!temp/.gitkeep
+!output/.gitkeep
+
+# EasyOCR model cache (downloaded on first run, no need to version)
+.EasyOCR/

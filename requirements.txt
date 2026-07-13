@@ -1,0 +1,34 @@
+# PDF/Image to Excel Extractor - Python dependencies
+#
+# Install with:
+#   pip install -r requirements.txt
+#
+# Note: tkinter itself ships with most Python installations. On Debian/Ubuntu
+# systems where it is missing, install it via your OS package manager first:
+#   sudo apt-get install python3-tk
+#
+# Note: On first run, EasyOCR will automatically download its detection and
+# recognition model weights (a few hundred MB) to a local cache directory.
+# An internet connection is required the first time OCR is used.
+
+# --- PDF handling -----------------------------------------------------------
+PyMuPDF>=1.23.0
+
+# --- Image processing --------------------------------------------------------
+opencv-python-headless>=4.8.0
+numpy>=1.24.0
+Pillow>=10.0.0
+
+# --- OCR ----------------------------------------------------------------------
+easyocr>=1.7.1
+# Optional: improves automatic page-orientation correction (0/90/180/270).
+# If not installed, orientation correction is silently skipped and deskew
+# (fine-angle correction) still runs normally.
+pytesseract>=0.3.10
+
+# --- Excel export ---------------------------------------------------------------
+openpyxl>=3.1.2
+
+# --- GUI -------------------------------------------------------------------------
+customtkinter>=5.2.1
+tkinterdnd2>=0.3.0
